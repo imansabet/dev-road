@@ -1,0 +1,21 @@
+# Backup files
+*~
+
+# Vim
+*.swp
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Temporary
+tmp/
+temp/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
