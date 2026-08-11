@@ -1,0 +1,13 @@
+[Unit]
+Description=Dummy Systemd Service
+After=network.target
+
+[Service]
+Type=simple 
+ExecStart=/usr/local/bin/dum.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+
